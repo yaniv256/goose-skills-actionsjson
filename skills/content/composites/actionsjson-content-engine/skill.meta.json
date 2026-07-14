@@ -1,0 +1,19 @@
+{
+  "slug": "actionsjson-content-engine",
+  "category": "composites",
+  "tags": ["content", "social", "brand"],
+  "installation": {
+    "base_command": "npx goose-skills install actionsjson-content-engine",
+    "supports": ["claude", "cursor", "codex"]
+  },
+  "requires_skills": [
+    "brand-voice-extractor",
+    "generate-voice-guide",
+    "create-x-content",
+    "create-linkedin-content",
+    "content-brief-factory",
+    "social-kit",
+    "youtube-apify-transcript"
+  ],
+  "github_url": "https://github.com/gooseworks-ai/goose-skills"
+}
