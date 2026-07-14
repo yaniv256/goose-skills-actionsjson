@@ -1,7 +1,47 @@
 {
   "version": "1.2.0",
-  "generated": "2026-07-09",
+  "generated": "2026-07-14",
   "skills": [
+    {
+      "slug": "actionsjson-content-engine",
+      "name": "actionsjson-content-engine",
+      "category": "composites",
+      "domain": "content",
+      "description": ">",
+      "tags": "content, social, brand",
+      "path": "skills/content/composites/actionsjson-content-engine",
+      "files": [
+        "skills/content/composites/actionsjson-content-engine/SKILL.md",
+        "skills/content/composites/actionsjson-content-engine/skill.meta.json"
+      ],
+      "metadata": {
+        "slug": "actionsjson-content-engine",
+        "category": "composites",
+        "tags": [
+          "content",
+          "social",
+          "brand"
+        ],
+        "installation": {
+          "base_command": "npx goose-skills install actionsjson-content-engine",
+          "supports": [
+            "claude",
+            "cursor",
+            "codex"
+          ]
+        },
+        "requires_skills": [
+          "brand-voice-extractor",
+          "generate-voice-guide",
+          "create-x-content",
+          "create-linkedin-content",
+          "content-brief-factory",
+          "social-kit",
+          "youtube-apify-transcript"
+        ],
+        "github_url": "https://github.com/gooseworks-ai/goose-skills"
+      }
+    },
     {
       "slug": "ad-angle-miner",
       "name": "ad-angle-miner",
